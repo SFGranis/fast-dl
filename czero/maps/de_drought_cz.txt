@@ -1,0 +1,35 @@
+de_drought_cz - Bomb/Defuse
+by Ozzymonger or just Ozzy (ozzymonger at myself dot com)
+Map for Condition Zero!
+
+So, here it is. The final version.
+The map title doesn´t really fit anymore,
+but I couldn´t come up with anything else so.
+
+NOTE! The map uses standard CZ wad files & models.
+There are some custom textures included inside of the bsp file.
+
+Counter-Terrorists:
+Prevent Terrorists from bombing
+any of the two sites.
+
+Terrorists:
+The Terrorist carrying the C4
+must plant and destroy any of
+the two sites.
+
+Other Notes: There are 2 C4 Bomb Targets in this mission.
+
+Texture credits - (credits might be wrong/missing, and if so, 
+my biggest apologies)
+
+de_karachi (CompoSITe)
+cs_ciudad
+cs_india (Atomfried)
+cs_costabrava (Dr.DK)
+de_halla (Philip Klevestav)
+cs_italy_cz (DigiChaos)
+& Valve
+
+
+(Press Fire to Continue)

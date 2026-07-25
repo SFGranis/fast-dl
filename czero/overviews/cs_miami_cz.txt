@@ -1,0 +1,14 @@
+// overview description file for cs_miami_cz.bsp
+
+global 
+{
+	ZOOM	1.43
+	ORIGIN	-288 	-753	-385
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_miami_cz.bmp"
+	HEIGHT	-385
+}

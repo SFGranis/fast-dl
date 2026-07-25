@@ -1,0 +1,105 @@
+// Detail texture map file for de_drought_cz level
+// [texture name]	[detail texture name]		[hscale]	[vscale]
+
+// czcs_italy
+
+carpet-sn03		detail/dt_carpet1		10.0		10.0
+cr_miscwood2b		detail/dt_stone1		10.0		10.0
+cubldb			detail/dt_plaster1 		10.0		10.0
+cubldc			detail/dt_plaster1 		10.0		10.0
+cxbrickj		detail/dt_stone1		5.0		5.0
+pwal6d			detail/dt_stone2 		10.0		10.0
+pwtrim2			detail/dt_wood2 		5.0		5.0
+stair-r01		detail/dt_wood2 		5.0		5.0
+stair-t01		detail/dt_wood2 		5.0		5.0
+{cuivy			detail/dt_snow2			10.0		10.0
+{misc_ironwin		detail/dt_metal2 		10.0		10.0
+{mtl_fnc_euro		detail/dt_metal2 		10.0		10.0
+{tk_plantLG1		detail/dt_snow2			10.0		10.0
+
+// czde_inferno
+
+cr_riverbed		detail/dt_smooth1 		5.0		5.0
+cutrma			detail/dt_stone1 		10.0		10.0
+cuwllg			detail/dt_plaster2 		10.0		10.0
+cuwndh			detail/dt_plaster2 		10.0		10.0
+cxstairsd		detail/dt_wood2 		10.0		10.0
+cxwlle			detail/dt_smooth1 		10.0		10.0
+cxwoodm			detail/dt_wood2 		5.0		5.0
+generic012		detail/dt_metal2 		5.0		5.0
+misc_lantern		detail/dt_smooth1 		10.0		10.0
+MISC_LGHT_YEL		detail/dt_smooth1 		10.0		10.0
+pi_corbel		detail/dt_stone1 		10.0		10.0
+pi_grnmetal		detail/dt_metal2 		5.0		5.0
+pi_lantern		detail/dt_stone1 		10.0		10.0
+rv_litwin4pane		detail/dt_stone1 		10.0		10.0
+spanish_roof2_1		detail/dt_stone1 		10.0		10.0
+spanish_roof2_2		detail/dt_stone1 		10.0		10.0
+tk_barrel2		detail/dt_wood	 		5.0		5.0
+tk_barreltop		detail/dt_wood	 		5.0		5.0
+tk_ceiling		detail/dt_plaster2 		10.0		10.0
+tk_door6		detail/dt_wood	 		5.0		5.0
+{tk_steeldoor		detail/dt_metal1		5.0		5.0
+
+// czde_sienna
+
+djCrate1Side		detail/dt_wood			5.0		5.0
+djCrate1Side2		detail/dt_wood			5.0		5.0
+djEstWll2W2Dr		detail/dt_stone3		10.0		10.0
+djEstWll3		detail/dt_stone3		10.0		10.0
+djEstWll3AD3		detail/dt_stone3		10.0		10.0
+djEstWll3ArchDr		detail/dt_stone3		10.0		10.0
+djEstWll3c		detail/dt_stone3		10.0		10.0
+djEstWll3DrW2		detail/dt_stone3		10.0		10.0
+djestwll3grf		detail/dt_stone3		10.0		10.0
+djEstWll3W11		detail/dt_stone3		10.0		10.0
+djEstWll5		detail/dt_stone3		10.0		10.0
+djEstWll5b		detail/dt_stone2		10.0		10.0
+djEstWll5c		detail/dt_stone2		10.0		10.0
+djEstWll5W2		detail/dt_stone3		10.0		10.0
+djEstWll5W2b		detail/dt_stone3		10.0		10.0
+djEstWll5W2c		detail/dt_stone2		10.0		10.0
+djEstWll5W2Dr		detail/dt_stone3		10.0		10.0
+djEstWll5W3		detail/dt_stone3		10.0		10.0
+djEstWll6W3		detail/dt_stone3		10.0		10.0
+djEstWll7		detail/dt_plaster2		10.0		10.0
+djEstWll7W1a		detail/dt_plaster2		10.0		10.0
+djEstWll8Trim		detail/dt_stone3		10.0		10.0
+djGrass1		detail/dt_grass1		10.0		10.0
+djGrass4		detail/dt_ground1		10.0		10.0
+djGrnd1_a		detail/dt_stone3		10.0		10.0
+djGrnd1_b		detail/dt_stone3		10.0		10.0
+djGrnd1_c		detail/dt_stone3		10.0		10.0
+djwall3split		detail/dt_stone1		10.0		10.0
+eastcarpet2		detail/dt_carpet1		5.0		5.0
+eastcarpet3b		detail/dt_carpet1		5.0		5.0
+i_floor1		detail/dt_stone3		10.0		10.0
+i_floor2		detail/dt_stone3		10.0		10.0
+i_roof_tile1		detail/dt_stone1 		10.0		10.0
+i_roof_tile3		detail/dt_stone1 		10.0		10.0
+{eastline1		detail/dt_fabric1 		10.0		10.0
+
+// czde_truth
+
+{lattice_2		detail/dt_snow2			10.0		10.0
+
+//
+
+!dark_water		detail/dt_smooth1		10.0		10.0
+blister_carpet1		detail/dt_carpet1		5.0		5.0
+blister_rope2		detail/dt_fabric1 		5.0		5.0
+cuwllg_05		detail/dt_plaster2 		10.0		10.0
+cuwllg_06		detail/dt_plaster2 		10.0		10.0
+cuwllg_09		detail/dt_plaster2 		10.0		10.0
+cuwllg_14		detail/dt_plaster2 		10.0		10.0
+cxbrickk		detail/dt_stone1		10.0		10.0
+dk_build7b		detail/dt_plaster2 		10.0		10.0
+pk_dodplanks		detail/dt_wood2 		5.0		5.0
+tk_herekerug		detail/dt_carpet1		5.0		5.0
+ttpgcc50		detail/dt_stone3		10.0		10.0
+{br2_wood01b		detail/dt_snow2			10.0		10.0
+{in_00			detail/dt_snow2			10.0		10.0
+{ozzy			detail/dt_fabric1 		5.0		5.0
+{radiant		detail/dt_fabric1 		5.0		5.0
++0~fifties_lgt2		detail/dt_smooth1		10.0		10.0
+generic011		detail/dt_metal2 		5.0		5.0

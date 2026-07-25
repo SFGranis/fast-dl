@@ -1,0 +1,12 @@
+Dust - Bomb/Defuse
+by Lazy^IgGy
+
+Counter-Terrorists: Prevent Terrorists
+from bombing the dam and water generator.
+Team members must defuse any bombs 
+that threaten targeted areas.
+
+Terrorists: The Terrorist carrying the
+C4 must destroy one of the targets. 
+
+(Press FIRE to continue)

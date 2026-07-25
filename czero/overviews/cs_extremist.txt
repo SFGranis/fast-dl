@@ -1,0 +1,14 @@
+// overview description file for new.bsp //  cs_extremist was created by Osirao and Honey 
+
+global 
+{
+	ZOOM	2.10
+	ORIGIN	520.00  1035.50  -1073
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_extremist.bmp"
+	HEIGHT	-1073.00
+}

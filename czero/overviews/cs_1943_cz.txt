@@ -1,0 +1,14 @@
+//overview description file for cs_1943_cz.bsp
+
+global
+{
+	ZOOM	1.81 
+	ORIGIN	748.50	     -1788        160
+	ROTATED 0
+}
+
+layer
+{
+	IMAGE	"overviews/cs_1943_cz.bmp"
+	HEIGHT	-321
+} 

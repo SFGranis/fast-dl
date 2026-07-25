@@ -1,0 +1,14 @@
+// overview description file for de_tuscan_cz.bsp
+
+global
+{
+	ZOOM	1.65
+	ORIGIN	415.80	1347.40	-319.00
+	ROTATED	0
+}
+
+layer
+{
+	IMAGE	"overviews/de_tuscan_cz.bmp
+	HEIGHT	-977.00
+}

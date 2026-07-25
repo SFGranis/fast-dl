@@ -1,0 +1,14 @@
+// overview description file for de_1945_cz by la_cucaracha
+
+global 
+{
+	ZOOM	1.26
+	ORIGIN	0 	-384	224
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/de_1945_cz.bmp"
+	HEIGHT	-513
+}
