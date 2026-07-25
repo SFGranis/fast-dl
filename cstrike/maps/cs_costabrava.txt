@@ -1,0 +1,51 @@
+CS_COSTABRAVA - Hostage Rescue.
+- Dr.DK's entry for the Bikini Hangout Contest. (www.bikinihangout.com) -
+
+by Martijn Schrijver aka Dr.DK
+(de_stonepit, de_battle_isle[2], de_downtown, cs_costabrava)
+
+drdk@cscentral.com
+www.drdk.cscentral.com
+
+"The Terrorists are holding the Supermodels hostage at the Bikini Hangout® Mansion. 
+The Counter-Terrorist group's job is to rescue the hostages and bring them to safety unharmed." 
+
+
+NOTE: 2 rescue points (inside church; backyard of the mansion near the CT's)
+      2x2 hostages (gamesroom; swimming pool T's)	
+
+
+Special thanks to:
+Ginsengavenger, Ginsengavenger, [iMPC]Fast, Gohan/5chaap2k, aKra, GoT
+
+Mapping Brushwork by:
+Dr.DK
+
+Textures by:
+Dr.DK
+Others by (Backslider, Ginsengavenger, Illa/B@tman, Valve)
+
+Sprites by:
+Dr.DK
+Others by (Ginsengavenger, Valve)
+
+Models by:
+Ginsengavenger
+Others by (Warbeast; Hostages by Gabor, reskinned by [iMPC]Fast)
+
+Sounds by:
+Dr.DK
+
+Skybox by:
+Blade [www.blademapping.de]
+
+
+CS_COSTABRAVA FINAL
+04/14/03
+
+
+
+
+
+
+

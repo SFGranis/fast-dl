@@ -1,0 +1,14 @@
+// overview description file for de_morningstar.bsp
+
+global 
+{
+	ZOOM	1.10
+	ORIGIN	288.00 	-153.83	104.00
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/de_morningstar.bmp"
+	HEIGHT	-353
+}

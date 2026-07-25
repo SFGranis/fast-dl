@@ -1,0 +1,12 @@
+gfx/env/yellowskybk.tga
+gfx/env/yellowskydn.tga
+gfx/env/yellowskyft.tga
+gfx/env/yellowskylf.tga
+gfx/env/yellowskyrt.tga
+gfx/env/yellowskyup.tga
+maps/cs_bikiniresort.res
+maps/cs_bikiniresort.txt
+models/ikin/admad.mdl
+sound/ambience/Birds4.wav
+sound/ambience/rd_waves.wav
+sprites/3dmflared.spr

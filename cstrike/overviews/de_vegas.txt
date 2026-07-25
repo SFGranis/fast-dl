@@ -1,0 +1,14 @@
+// overview description file for de_vegas.bsp
+
+global 
+{
+	ZOOM	1.60
+	ORIGIN	1853	-1292	-1089
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/de_vegas.bmp"
+	HEIGHT	-1089
+}

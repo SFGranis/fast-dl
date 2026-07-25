@@ -1,0 +1,14 @@
+// overview description file for de_wanted.bsp
+
+global 
+{
+	ZOOM	1.33
+	ORIGIN	-704	899.55	192
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/de_wanted.bmp"
+	HEIGHT	-129
+}

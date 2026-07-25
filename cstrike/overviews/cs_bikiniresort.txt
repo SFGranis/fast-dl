@@ -1,0 +1,15 @@
+// overview description file for cs_bikiniresort.bsp
+
+global 
+{
+ZOOM 1.51
+ORIGIN 1392 784 64
+ROTATED 0
+}
+
+layer 
+{
+IMAGE "overviews/cs_bikiniresort.bmp"
+HEIGHT -257
+}
+

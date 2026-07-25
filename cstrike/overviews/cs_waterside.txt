@@ -1,0 +1,14 @@
+// overview description file for cs_waterside.bsp
+
+global 
+{
+	ZOOM	1.44
+	ORIGIN	14.94 	-1128.13	      -576
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_waterside.tga"
+	HEIGHT	-1881
+}

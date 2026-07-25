@@ -1,0 +1,14 @@
+// overview description file for cs_mari.bsp
+
+global 
+{
+	ZOOM	1.82
+	ORIGIN	-1843.28	1147.75 -229
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_mari.bmp"
+	HEIGHT	-229
+}

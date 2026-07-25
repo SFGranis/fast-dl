@@ -1,0 +1,14 @@
+// overview description file for de_damage.bsp
+
+global 
+{
+	ZOOM	1.08
+	ORIGIN	-152 	-208	-1057
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/de_damage.bmp"
+	HEIGHT	-1057
+}

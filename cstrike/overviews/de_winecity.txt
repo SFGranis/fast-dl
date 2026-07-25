@@ -1,0 +1,14 @@
+// overview description file for de_winecity.bsp
+
+global 
+{
+	ZOOM	1.71
+	ORIGIN	-704	340	14
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/de_winecity.bmp"
+	HEIGHT	14
+}

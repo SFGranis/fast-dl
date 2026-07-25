@@ -1,0 +1,14 @@
+// overview description file for de_ciel_c3.bsp
+
+global
+{
+    ZOOM 1.51
+    ORIGIN 96.00 -48.00 -257.00
+    ROTATED 1
+}
+
+layer
+{
+    IMAGE "overviews/de_ciel_c3.bmp"
+    HEIGHT -257.00
+}

@@ -1,0 +1,9 @@
+BIKINIRESORT - Hostage Rescue
+Mapping and textures by:
+Erik Jonsson aka EjrulF 
+
+The Terrorists are holding the Supermodels hostage at 
+the Bikini Hangout® Mansion. The Counter-Terrorist group's 
+job is to rescue the hostages and bring them to safety unharmed. 
+
+(Press FIRE to continue)

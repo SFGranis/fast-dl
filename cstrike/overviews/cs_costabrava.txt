@@ -1,0 +1,14 @@
+// overview description file for cs_costabrava.bsp
+
+global 
+{
+	ZOOM	1.38
+	ORIGIN	-158.88 	132.88	-1696
+	ROTATED	1
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_costabrava.bmp"
+	HEIGHT	-1696
+}

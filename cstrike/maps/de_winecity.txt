@@ -1,0 +1,7 @@
+Winecity - Bomb/Defuse
+by Hedgehog (yatskevich_egor@ukr.net)
+Texture builds by Valve software
+
+Counter-Terrorists: Must protect a city.
+
+Terrorists: To destroy a city. 

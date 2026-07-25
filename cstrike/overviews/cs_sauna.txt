@@ -1,0 +1,14 @@
+// overview description file for cs_sauna.bsp
+
+global 
+{
+	ZOOM	3.24
+	ORIGIN	-352	485	-312
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/cs_sauna.tga"
+	HEIGHT	-753
+}
